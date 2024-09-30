@@ -40,21 +40,19 @@ Live Server에 올라가는 코드입니다. `develop branch`에서만 merge를 
 `develop branch`에는 언제나 `main branch`에 merge 할 수 있는 품질과 안정성이 보장된 코드가 유지 되어야 합니다.
 
 <aside>
-📌 `develop branch` 에 코드를 merge 할 때에는 무조건 `Pull Request`를 거쳐 1명 이상의 Reviewer에게 코드 리뷰 승인을 받아야 합니다!
+📌 `develop branch` 에 코드를 병합할 때에는 무조건 `Pull Request`를 거치며, 
 `Hotfix` 상황을 제외하고는 직접 Commit이 금지됩니다.
-
 </aside>
 
 ### feature
 
 하나의 Backlog 단위로 생성되는 Branch 입니다.
 
-`develop branch` 로부터 생성된 branch 일 때는 `develop branch` 로 Pull Request를 거쳐 Merge 해야 합니다.
+`develop branch` 로부터 생성된 branch 일 때는 `develop branch` 로 Pull Request를 거쳐 Squash 해야 합니다.
 
-`feature branch`는 branch 이름 세팅 시 `Backlog` 의 간단한 요약을 접미사로 추가해야 합니다.
+`feature branch`는 branch 이름 세팅 시 `issue` 에 따른 Type과 간단한 내용을 접미사로 추가해야 합니다.
 
-> ex) `feat-14-spring-security-config` - Spring Security 기술을 도입하고, 설정한다.
-> 
+> ex) `Feat/login for User`
 
 ## Commit Convention
 
@@ -84,7 +82,7 @@ Commit의 성격과 목적을 드러내는 사전에 정의된 단어 중 하나
 
 해당 Commit에서 어떤 변경사항이 발생했는지 다른 사람이 직관적으로 이해할 수 있도록 요약해 작성합니다.
 
-**커밋 메시지는 한글로 ~~한다 의 스타일로 작성합니다.**
+**커밋 메시지는 한글로 ~~한다. 의 스타일로 작성합니다.**
 
 > ex) Spring Security 의존성을 Gradle에 추가한다, Switch Component를 퍼블리싱한다 등
 
