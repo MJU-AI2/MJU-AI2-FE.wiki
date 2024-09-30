@@ -1,5 +1,5 @@
 ## Business Rule
-* [Github-Flow](https://github.com/username/repo/wiki/GithubFlow)
+* [Github-Flow](https://github.com/MJU-AI2/MJU-AI2-FE/wiki/Github-Flow)
 
 </details>
 
