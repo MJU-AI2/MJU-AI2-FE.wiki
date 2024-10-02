@@ -1,3 +1,5 @@
+* 해당 github-flow는 전통적인 git-flow를 프로젝트 규모에 맞게 적용한 규칙입니다.
+
 ```mermaid
 %%{init: { 'logLevel': 'debug', 'gitGraph': {'showBranches': true,'showCommitLabel': false}} }%%
 
@@ -88,5 +90,3 @@ Commit의 성격과 목적을 드러내는 사전에 정의된 단어 중 하나
 ## References
 - [Google Style Guide](https://github.com/google/styleguide)
 - [뱅크샐러드 styleguide](https://github.com/banksalad/styleguide)
-
-* 해당 github-flow는 통상적인 git-flow를 프로젝트 규모에 맞게 조정한 규칙입니다.
