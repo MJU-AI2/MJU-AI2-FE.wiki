@@ -9,13 +9,13 @@ gitGraph
     branch develop
     checkout develop
     commit
-    branch feat-xxxx
-    checkout feat-xxxx
+    branch feat/xx-xx
+    checkout feat/xx-xx
     commit
     commit
     commit
     checkout develop
-    merge feat-xxxx tag:"squash"
+    merge feat/xx-xx tag:"squash"
     commit
     checkout main
     merge develop
