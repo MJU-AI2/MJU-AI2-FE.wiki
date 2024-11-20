@@ -1,66 +1,10 @@
-* 해당 github-flow는 전통적인 git-flow를 프로젝트 규모에 맞게 적용한 규칙입니다.
-
-```mermaid
-%%{init: { 'logLevel': 'debug', 'gitGraph': {'showBranches': true,'showCommitLabel': false}} }%%
-
-gitGraph
-    commit
-    commit
-    branch develop
-    checkout develop
-    commit
-    branch feat/xx-xx
-    checkout feat/xx-xx
-    commit
-    commit
-    commit
-    checkout develop
-    merge feat/xx-xx tag:"squash"
-    commit
-    checkout main
-    merge develop
-    checkout develop
-    commit
-    commit
-
-```
-
-## Branch 별 설명
-
-### main
-
-Live Server에 올라가는 코드입니다. `develop branch`에서만 merge를 할 수 있습니다.
-
-`main branch`에는 직접 Commit이 금지됩니다.
-
-### develop
-
-**Default Branch** 입니다.
-
-`develop branch`에는 언제나 `main branch`에 merge 할 수 있는 품질과 안정성이 보장된 코드가 유지 되어야 합니다.
-
-<aside>
-📌 `develop branch` 에 코드를 병합할 때에는 무조건 `Pull Request`를 거치며, 
-`Hotfix` 상황을 제외하고는 직접 Commit이 금지됩니다.
-</aside>
-
-### feature
-
-하나의 Backlog 단위로 생성되는 Branch 입니다.
-
-`develop branch` 로부터 생성된 branch 일 때는 `develop branch` 로 Pull Request를 거쳐 Squash 해야 합니다.
-
-`feature branch`는 branch 이름 세팅 시 `issue` 에 따른 Type과 간단한 내용을 접미사로 추가해야 합니다.
-
-> ex) `Feat/login for User`
-
-## Commit Convention
+# Commit Convention
 
 ```
 ex) feat:로그인 페이지를 추가한다.
 ```
 
-### Type
+## Type
 
 Commit의 성격과 목적을 드러내는 사전에 정의된 단어 중 하나를 작성합니다.
 
@@ -86,7 +30,3 @@ Commit의 성격과 목적을 드러내는 사전에 정의된 단어 중 하나
 
 > ex) Spring Security 의존성을 Gradle에 추가한다, Switch Component를 퍼블리싱한다 등
 
-
-## References
-- [Google Style Guide](https://github.com/google/styleguide)
-- [뱅크샐러드 styleguide](https://github.com/banksalad/styleguide)
